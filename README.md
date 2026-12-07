@@ -84,6 +84,7 @@ _Add your lab screenshots to your repository folder and update the paths below:_
 ![Lab Evidence 3](images/001-lab-evidence.png)
 ![Lab Evidence 3](images/002-lab-evidence.png)
 ![Lab Evidence 3](images/003-lab-evidence.png)
+![Lab Evidence 3](images/file-cracker.png)
 
 ![Lab Evidence 4](images/04-lab-evidence.png)
 
